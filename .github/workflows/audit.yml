@@ -30,7 +30,7 @@ jobs:
 
       # 规则在仓库根的 deny.toml：许可证白名单、git 来源白名单（wdio 插件）。
       # 不编译项目，只读 Cargo.lock 与依赖元数据。
-      - uses: EmbarkStudios/cargo-deny-action@17aeb3c839e42274e2b8adf721c8c65edfdc74dd # v2.1.3
+      - uses: EmbarkStudios/cargo-deny-action@bb119f768ea239e765aeaef5769558d4f21213aa # v2.1.5
         with:
           command: check advisories bans sources licenses
           manifest-path: src-tauri/Cargo.toml
